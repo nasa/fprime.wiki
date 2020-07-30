@@ -9,8 +9,8 @@ Copy and paste this markdown into your newly created pull-request. Then ensure t
 |**_Originating Project/Creator_**| |
 |**_Base Branch_**| |
 |**_Short Description_**| |
-|**_Effected Component_**|  |
-|**_Effected Architectures(s)_**|  |
+|**_Affected Component_**|  |
+|**_Affected Architectures(s)_**|  |
 |**_Related Issue(s)_**|  |
 |**_Has Unit Tests (y/n)_**|  |
 |**_Build Checked (y/n)_**|  |
