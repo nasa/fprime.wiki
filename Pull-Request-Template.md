@@ -36,8 +36,8 @@ Copy and paste this markdown into your newly created pull-request. Then ensure t
 |**_Originating Project/Team_**| @mstarch |
 |**_Base Branch_**| devel |
 |**_Short Description_**| A contrived change as an example. |
-|**_Effected Component_**| Svc/FileDown |
-|**_Effected Architectures(s)_**| Linux |
+|**_Affected Component_**| Svc/FileDown |
+|**_Affected Architectures(s)_**| Linux |
 |**_Related Issue(s)_**| #1, #3, #16 |
 |**_Has Unit Tests (y/n)_**| y |
 |**_Build Checked (y/n)_**| y |
