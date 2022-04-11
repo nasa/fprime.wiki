@@ -53,7 +53,7 @@ cd fpp/compilers
 
 **WARNING:** <tag> used below is the same tag used above when releasing FPP tools.
 
-1. Update [fprime-fpp](https://github.com/fprime-community/fprime-fpp) version to match FPP tools version
+1. Update [fpp-pip](https://github.com/fprime-community/fpp-pip) version to match FPP tools version
 ```
 git fetch upstream
 git checkout upstream/devel
