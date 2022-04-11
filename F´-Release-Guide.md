@@ -17,7 +17,7 @@ In order to perform an F´ release the following tools are **strictly** required
 
 0. Linux (e.g. Ubuntu) and macOS machine running x86_64 architecture
 1. GraalVM Community Edition (https://www.graalvm.org/) with native-image installed (`gu install native-image`).
-3. `java` and `sbd-1.5.5`
+3. `java` and `sbt-1.5.5`
 4. Python packages installed via `pip`:
   1. `setuptools_scm`
   2. `twine`
