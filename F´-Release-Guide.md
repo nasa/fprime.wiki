@@ -51,6 +51,8 @@ cd fpp/compilers
 
 ### Release FPP Installation Package
 
+**WARNING:** <tag> used below is the same tag used above when releasing FPP tools.
+
 1. Update [fprime-fpp](https://github.com/fprime-community/fprime-fpp) version to match FPP tools version
 ```
 git fetch upstream
