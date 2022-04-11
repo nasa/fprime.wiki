@@ -128,6 +128,7 @@ This process will create and F´ release. Ensure that all necessary above releas
 4. Repeat step 3 until CI passes and `master` is stable
 6. Ensure clean `master` and `devel` branches by deleting local copies. This will scrub outstanding changes on `master` and `devel` branches.
 ```
+git fetch upstream
 git checkout upstream/master
 git branch -d master devel
 ```
