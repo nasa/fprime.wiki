@@ -154,7 +154,7 @@ git push upstream <tag> master devel
 8. Release through Github UI selecting tag created here.
 6. Build source and binary distribution package. WARNING: `git clean -xdf .` above **must** have been run first.
 ```
-git checkout <tag<
+git checkout <tag>
 python3 setup.py sdist bdist_wheel
 ```
 3. Publish source and binary distributions. WARNING: this **cannot** be undone
