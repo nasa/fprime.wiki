@@ -163,3 +163,11 @@ twine upload dist/*
 ```
 
 Hurrah!
+
+## Release tutorial and reference repositories
+
+Update the F´ submodule and release each of the tutorials and reference repositories
+* https://github.com/fprime-community/fprime-tutorial-hello-world
+* https://github.com/fprime-community/fprime-workshop-led-blinker
+* https://github.com/fprime-community/fprime-tutorial-math-component
+* https://github.com/fprime-community/fprime-system-reference
