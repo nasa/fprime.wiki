@@ -44,7 +44,6 @@ In a world of growing threats, NASA has made it clear that our software products
 | Development Item                                    |
 |-----------------------------------------------------|
 | Software bill-of-materials automation               |
-| Commanding and telemetry encryption                 |
 | Standard procedure for cybersecurity                |
 
 
@@ -54,9 +53,7 @@ Core to F Prime development is the use of model driven development techniques. T
 
 | Development Item                                                        |
 |-------------------------------------------------------------------------|
-| State machine autocoder integration with modeling.                      |
 | Unify flight and ground configuration.                                  |
-| Remove dependency on deprecated XML modeling.                           |
 | Add modeling support for interfaces and reusable subtopology instances. |
 | Add modeling support for range checking.                                |
 | Technical debt reduction and minor feature development.                 |
@@ -68,14 +65,14 @@ F Prime is designed to run across many different processor, operating system, an
 
 | Development Item                   |
 |------------------------------------|
-| VxWorks 7 support package upgrade. |
 | RISC-V reference deployment.       |
 | HPSC reference deployment.         |
 | Snapdragon reference deployment.   |
 | Tutorial extension development.    |
-| Baremetal reference deployment.    |
 | FreeRTOS reference deployment.     |
 | PyCubed reference deployment.      |
+
+
 
 ### Flagship
 
@@ -84,10 +81,9 @@ F Prime is preparing for use onflagship missions. This work addresses the gaps e
 | Development Item                                             |
 |--------------------------------------------------------------|
 | Data product management framework extensions and components. |
-| Flight software trace AKA "autopsy".                         |
-| Sequencer pooling component.                                 |
-| CCSDS packetization and CFDP level 1 support.                |
 | Advanced sequencing support with conditionals.               | 
+| CFDP level 1 support.                                        |
+| Flight software trace AKA "autopsy".                         |
 | Multi-priority queuing support.                              |
 | Resource arbitration component.                              |
 | Redundancy management component                              |
