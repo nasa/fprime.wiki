@@ -43,7 +43,6 @@ In a world of growing threats, NASA has made it clear that our software products
 
 | Development Item                                    |
 |-----------------------------------------------------|
-| Software bill-of-materials automation               |
 | Standard procedure for cybersecurity                |
 
 
