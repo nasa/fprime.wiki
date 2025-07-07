@@ -83,13 +83,10 @@ F Prime is preparing for use onflagship missions. This work addresses the gaps e
 | Advanced sequencing support with conditionals.               | 
 | CFDP level 1 support.                                        |
 | Flight software trace AKA "autopsy".                         |
-| Multi-priority queuing support.                              |
-| Resource arbitration component.                              |
-| Redundancy management component                              |
-| Uplink package and handling support                          |
 | Recoverable and Non-volatile storage (memory services)       |
-| High-level activity support                                  |
 | Telemetry selection criteria                                 |
+| Uplink package and handling support                          |
+| Multi-priority queuing support.                              |
 
 
 ### Process
