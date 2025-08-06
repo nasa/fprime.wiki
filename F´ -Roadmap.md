@@ -50,12 +50,13 @@ In a world of growing threats, NASA has made it clear that our software products
 
 Core to F Prime development is the use of model driven development techniques. This work is to maintain our domain specific F Prime Prime (FPP) modeling language and expands its used for effectively developing flight software.
 
-| Development Item                                                        |
-|-------------------------------------------------------------------------|
-| Unify flight and ground configuration.                                  |
-| Add modeling support for interfaces and reusable subtopology instances. |
-| Add modeling support for range checking.                                |
-| Technical debt reduction and minor feature development.                 |
+| Development Item                                                          |
+|---------------------------------------------------------------------------|
+| Improved subtopologies with templates and parameters                      |
+| Unified modeling of space-partitioned software                            |
+| Command argument validation                                               |
+| Interoperability with other frameworks, such as ROS                       |
+| Component development in other languages such as Python and Rust          |
 
 
 ### Platforms
