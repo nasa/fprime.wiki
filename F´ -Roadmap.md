@@ -53,8 +53,9 @@ Core to F Prime development is the use of model driven development techniques. T
 | Development Item                                                          |
 |---------------------------------------------------------------------------|
 | Improved subtopologies with templates and parameters                      |
-| Unified modeling of space-partitioned software                            |
+| C++ autocoding backend for small systems                                  |
 | Command argument validation                                               |
+| Unified modeling of space-partitioned software                            |
 | Interoperability with other frameworks, such as ROS                       |
 | Component development in other languages such as Python and Rust          |
 
