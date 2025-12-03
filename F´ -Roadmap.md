@@ -33,7 +33,6 @@ Flight software development is a specific skill set. This work is to develop and
 | Development Item                                      |
 |-------------------------------------------------------|
 | Maintain and improve F Prime Flight Software Workshop |
-| Develop advanced F Prime workshop                     |
 | Develop F Prime certification                         |
 
 
