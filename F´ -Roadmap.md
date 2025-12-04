@@ -65,18 +65,16 @@ F Prime is designed to run across many different processor, operating system, an
 
 | Development Item                   |
 |------------------------------------|
-| RISC-V reference deployment.       |
-| HPSC reference deployment.         |
-| Snapdragon reference deployment.   |
-| Tutorial extension development.    |
-| FreeRTOS reference deployment.     |
-| PyCubed reference deployment.      |
-
+| Baremetal reference project        |
+| RISC-V reference project           |
+| HPSC reference project             |
+| Snapdragon reference project       |
+| Tutorial extension development     |
 
 
 ### Flagship
 
-F Prime is preparing for use onflagship missions. This work addresses the gaps existing between what flagship missions have to today and what F´ brings to the table.
+F Prime is preparing for use on flagship missions. This work addresses the gaps existing between what flagship missions have to today and what F´ brings to the table.
 
 | Development Item                                             |
 |--------------------------------------------------------------|
