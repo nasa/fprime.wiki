@@ -64,13 +64,16 @@ Core to F Prime development is the use of model driven development techniques. T
 
 F Prime is designed to run across many different processor, operating system, and avionics architectures. This work maintains a set of support packages, reference deployments, and automated tests for commonly used platforms to ensure their users get of the ground quickly.
 
-| Development Item                   |
-|------------------------------------|
-| Baremetal reference project        |
-| RISC-V reference project           |
-| HPSC reference project             |
-| Snapdragon reference project       |
-| Tutorial extension development     |
+| Development Item                       |
+|----------------------------------------|
+| Baremetal reference project            |
+| RISC-V VxWorks reference project       |
+| HPSC reference project                 |
+| Hub reference project                  |
+| Enhance F Prime Continuous Integration |
+| Snapdragon reference project           |
+| RISC-V Linux reference project         |
+| Tutorial extension development         |
 
 
 ### Flagship
