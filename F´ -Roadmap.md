@@ -87,6 +87,7 @@ F Prime is preparing for use on flagship missions. This work addresses the gaps 
 | Development Item                                             |
 |--------------------------------------------------------------|
 | Data product management framework extensions and components. |
+| File patching. |
 | Advanced sequencing support with conditionals.               | 
 | Telemetry selection criteria                                 |
 | CFDP level 1 support.                                        |
