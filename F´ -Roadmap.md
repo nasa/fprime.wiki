@@ -69,9 +69,9 @@ F Prime is designed to run across many different processor, operating system, an
 |----------------------------------------|
 | Baremetal reference project            |
 | RISC-V VxWorks reference project       |
+| Enhance F Prime Continuous Integration |
 | HPSC Linux reference project           |
 | Hub reference project                  |
-| Enhance F Prime Continuous Integration |
 | HPSC VxWorks reference project         |
 | cFS reference project                  |
 | ROS reference project                  |
