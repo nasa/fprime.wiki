@@ -1,4 +1,4 @@
-This is the current (2024-08-21)F´ roadmap. This represents the current course of the project.
+This is the current (2026-01-06) F´ roadmap. This represents the current course of the project.
 
 Please feel free to comment on our [roadmap discussion](https://github.com/nasa/fprime/discussions/3082)
 
