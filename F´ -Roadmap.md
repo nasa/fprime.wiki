@@ -30,10 +30,11 @@ F Prime is primarily charged with fixing reported bugs and supporting users. Thi
 Flight software development is a specific skill set. This work is to develop and maintain training in this field.
 
 
-| Development Item                                      |
-|-------------------------------------------------------|
-| Maintain and improve F Prime Flight Software Workshop |
-| Develop F Prime certification                         |
+| Development Item                          |
+|-------------------------------------------|
+| Maintain F Prime Flight Software Workshop |
+| Add Modules of Interest to Workshop       |
+| Develop F Prime certification             |
 
 
 ### Security
@@ -87,11 +88,11 @@ F Prime is preparing for use on flagship missions. This work addresses the gaps 
 |--------------------------------------------------------------|
 | Data product management framework extensions and components. |
 | Advanced sequencing support with conditionals.               | 
+| Telemetry selection criteria                                 |
 | CFDP level 1 support.                                        |
+| Uplinked file dispatch, automation, and bundling             |
 | Flight software trace AKA "autopsy".                         |
 | Recoverable and Non-volatile storage (memory services)       |
-| Telemetry selection criteria                                 |
-| Uplink package and handling support                          |
 | Multi-priority queuing support.                              |
 
 
