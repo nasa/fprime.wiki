@@ -44,6 +44,11 @@ In a world of growing threats, NASA has made it clear that our software products
 | Development Item                                    |
 |-----------------------------------------------------|
 | Standard procedure for cybersecurity                |
+| Post-quantum uplink encryption                      |
+| Cybersecurity testing                               |
+| Deep hardening of framework                         |
+| Real time threat detection                          |
+| Integration with secure OSes                        |
 
 
 ### Modeling
