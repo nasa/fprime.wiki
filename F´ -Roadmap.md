@@ -60,7 +60,8 @@ Core to F Prime development is the use of model driven development techniques. T
 | State machines state telemetry                                            |
 | C++ autocoding backend for small systems                                  |
 | Improved subtopologies with templates and parameters                      |
-| Improved support for components that wait for external input              |
+| Improved support for components that wait for external input.             |
+| Custom pattern graph specifiers                                           |
 | Visualization of state machines                                           |
 | Improved visualization of topologies                                      |
 | Command argument validation                                               |
