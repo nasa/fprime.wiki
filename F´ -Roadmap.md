@@ -10,7 +10,7 @@ Please feel free to comment on our [roadmap discussion](https://github.com/nasa/
 | Training    | Train users in the ways of F Prime and Flight Software Development.                        |         
 | Security    | Security practices, security feature development, and security mandates.                   |
 | Modeling    | F Prime Prime (FPP) development, and model driven development tooling.                     |
-| Deployments | Support and reference applications for various processor, OS, and avionics architectures.  | 
+| Platforms   | Support and reference applications for various processor, OS, and avionics architectures.  | 
 | Flagship    | Feature development required to support large-scale (flagship) software and missions.      |
 | Process     | Tooling and practices needed to expedite the implementation of class-B software processes. |
 
