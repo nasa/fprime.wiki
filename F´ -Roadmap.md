@@ -87,6 +87,7 @@ F Prime is designed to run across many different processor, operating system, an
 | Snapdragon reference project           |
 | RISC-V Linux reference project         |
 | Tutorial extension development         |
+| Representative System Reference        |
 
 
 ### Flagship
