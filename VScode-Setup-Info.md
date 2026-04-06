@@ -13,7 +13,7 @@
 
 * Next on the panel to the right of the leftmost panel, 
   * Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to build for: 
-    * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types in this case, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the choices. 
+    * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types in this case, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the build type choices. 
       
       <img width="854" height="223" alt="image" src="https://github.com/user-attachments/assets/87e989f5-39a2-4a96-b751-cbabee8f536d" />
 
