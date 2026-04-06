@@ -8,10 +8,10 @@
         "MIMode": "lldb"
     },
 ```
-* Click on the triangle with a tool in it on the leftmost panel (11th icon down on the image below)
+* Click on the CMake icon (triangle with a tool in it) on the leftmost panel) (11th icon down on the image below)
   * <img width="386" height="1276" alt="image" src="https://github.com/user-attachments/assets/a166bdde-b448-4252-8ca4-f5e0f46672e0" />
 
-* next on the panel to the right of the leftmost panel, 
+* Next on the panel to the right of the leftmost panel, 
   * Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: 
     * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the choices. 
     * The build types are the following:
