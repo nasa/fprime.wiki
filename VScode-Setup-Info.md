@@ -9,7 +9,7 @@
     },
 ```
 * Click on the triangle with a tool in it on the leftmost panel (11th icon down)
-     <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
+  * <img width="386" height="1276" alt="image" src="https://github.com/user-attachments/assets/a166bdde-b448-4252-8ca4-f5e0f46672e0" />
 
 * next on the panel to the right of the leftmost panel, 
   * Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: 
