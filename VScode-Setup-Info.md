@@ -26,20 +26,19 @@
          <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
          <img width="405" height="670" alt="image" src="https://github.com/user-attachments/assets/0a19e260-9b07-4c8a-8bd8-12f8a2966d63" />
 
-* If you want to build unit test, then go to the "[Targets in Preset]" under "Build" and click edit (looks like a pencil) on it, it will allow you to select a target. Type your target, in our current assignment we are working on CRC for PrmDB, so we search for Svc_PrmDb in the entry box and select Svc_PrmDb_ut_exe (if you are trying to test Os, select Os_ut_exe)
+* If you want to build unit test, then go to the "[Targets in Preset]" under "Build" and click edit (looks like a pencil) on it, it will allow you to select a target in the top center text box. Type your target, (e.g., if you want to run the unit test for Svc/PrmDB, search for Svc_PrmDb in the entry box and select Svc_PrmDb_ut_exe. If you are trying to test Os, select Os_ut_exe)
 
      <img width="265" height="60" alt="image" src="https://github.com/user-attachments/assets/f4beb5ff-79af-4577-961b-66e7aae1ca9c" />
      <img width="616" height="396" alt="image" src="https://github.com/user-attachments/assets/7a8f1282-472f-4d46-9bcc-fc0a9bcaef16" />
      <img width="408" height="72" alt="image" src="https://github.com/user-attachments/assets/6958d89a-d17a-43f3-8013-df5828582471" />
-* If you click the symbol (looks like a box with dots in it with an arrow pointing down) next to "Build", the it will do a "build all" 
-  * If it complains, it could be because it can't cmake, so you can add it to your /Users/coda/Library/Application Support/Code/user
-/settings.json file and put the following line:
+* If you click the symbol (looks like a box with dots in it with an arrow pointing down) next to "Build", then it will run a "build all" 
+  * If it complains, it could be because it can't cmake, so you can add it to your /Users/\<put-your-user-name-here\>/Library/Application Support/Code/user/settings.json file and put the following line:
 
-        "cmake.cmakePath": "/Users/coda/FPRIME-INFRA/fprime/fprime-venv/bin/cmake"
+        "cmake.cmakePath": "/Users/\<replace-with-your-user-name\>/FPRIME-INFRA/fprime/fprime-venv/bin/cmake"
 
      <img width="399" height="77" alt="image" src="https://github.com/user-attachments/assets/eaaec719-8b73-48b8-b38e-641f100df956" />
 * Next either click 'Build" in one of the two places:
-  * the orange bar on the bottom 
+  * the bar on the bottom 
      <img width="408" height="29" alt="image" src="https://github.com/user-attachments/assets/f4a34d0e-d1cd-4718-936f-1b16469ffc41" />
   * the build icon to the right of the "Build", which is after the "Configure", which looks like a box of dots with an arrow pointing down into it
      <img width="408" height="70" alt="image" src="https://github.com/user-attachments/assets/f0a923cf-da8f-4def-8209-8e02e772dccc" />
