@@ -45,3 +45,17 @@
 * Next hit the bug to the right of "Build" on the orange bar,  which will prompt you to enter the Unit test that you want to debug and type in Svc_PrmDb_ut_exe in the selection box
      <img width="385" height="26" alt="image" src="https://github.com/user-attachments/assets/1eb88a17-f24c-4e83-aca0-bafd50bf5ee5" />
      <img width="614" height="213" alt="image" src="https://github.com/user-attachments/assets/a00a94f0-096d-40fc-bda9-2eae3e0ad120" />
+
+
+
+# How to setup VScode for debugging
+* Make sure the CMAKE Tools extension is installed. https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools
+* Make sure CMake is installed on your system
+* macOS: You do not need the full Xcode IDE (which is several gigabytes). You only need the Xcode Command Line Tools, which provide the clang compiler and lldb debugger. You can install these by running xcode-select --install in your terminal.
+* C/C++ Extension: The Microsoft C/C++ extension is required for IntelliSense and the actual debugging engine.
+* NOTE: I did not need to make my own launch.json file to do the debugging since the F' CMake system creates one
+
+
+<img width="573" height="72" alt="image" src="https://github.com/user-attachments/assets/4666206f-3031-43e6-856a-5bcc28e9b19e" />
+
+* IMPORTANT!! When you want to debug, you  need to click on the ladybug on the bottom bar. NOT the 4th icon on the left panel with the ladybug on a triangle, since that will ask you for a launch.json and ask you to click the run and debug button and complain about stuff.  So avoid that left panel debug and use the ladybug on the bottom!!!
