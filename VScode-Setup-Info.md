@@ -2,14 +2,14 @@
 * NOTE: This process is the configuration for vscode cmake plugin. The F' cmake system is written so it is consistent with the way vscode builds through cmake. So this is normal vscode project setup except for the presets which is F' specific and the targets which are specific to any project.   This strategy will create a launch.json file that will work for all your unit tests, so if you want to switch to another unit test, you just have to click on the debug "bug" on the bar at the bottom of the vscode GUI.
 <img width="709" height="143" alt="image" src="https://github.com/user-attachments/assets/a3c76b93-62dc-4fa1-974f-e7d41dfca841" />
 
-* cd /Users/coda/FPRIME-INFRA/fprime/Svc/PrmDb
-* Click on the triangle with a tool in it on the leftmost panel (11th icon down)
-     <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
-* Note, I also added the following to /Users/coda/Library/Application Support/Code/user
+* Add the following to /Users/<replace-with-your-user-name>/Library/Application Support/Code/user
 
     "cmake.debugConfig": {
         "MIMode": "lldb"
     },
+* Click on the triangle with a tool in it on the leftmost panel (11th icon down)
+     <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
+
 * next on the panel to the right of the leftmost panel, 
   * Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: 
     * NOTE: you won't see the 3 build types if you already selected it previously, so if you want to see the 3 build types, click on the pencil next to the build type in the line (e.g., "F' Unit Test preset") underneath "Configure" and you will see the choices. 
