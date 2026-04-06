@@ -9,7 +9,8 @@
     },
 ```
 * Click on the CMake icon (triangle with a tool in it) on the leftmost panel) (11th icon down on the image below)
-  * <img width="386" height="1276" alt="image" src="https://github.com/user-attachments/assets/a166bdde-b448-4252-8ca4-f5e0f46672e0" />
+  * <img width="248" height="628" alt="image" src="https://github.com/user-attachments/assets/2d136803-e800-4542-8c36-813cd187577b" />
+
 
 * Next on the panel to the right of the leftmost panel, 
   * Click on the folded page to the right of "Configure", which will give you a drop-down list of which build types you want to do: 
