@@ -2,13 +2,13 @@
 * NOTE: This process is the configuration for vscode cmake plugin. The F' cmake system is written so it is consistent with the way vscode builds through cmake. So this is normal vscode project setup except for the presets which is F' specific and the targets which are specific to any project.   This strategy will create a launch.json file that will work for all your unit tests, so if you want to switch to another unit test, you just have to click on the debug "bug" on the bar at the bottom of the vscode GUI.
 <img width="709" height="143" alt="image" src="https://github.com/user-attachments/assets/a3c76b93-62dc-4fa1-974f-e7d41dfca841" />
 
-* Add the following to /Users/\<replace-with-your-user-name\>/Library/Application Support/Code/user/settings.json file
+* (For Mac users only) Add the following to /Users/\<replace-with-your-user-name\>/Library/Application Support/Code/user/settings.json file to indicate you are using the LLDB debugger, which is the default debugger for Mac.
 ```
     "cmake.debugConfig": {
         "MIMode": "lldb"
     },
 ```
-* Click on the triangle with a tool in it on the leftmost panel (11th icon down)
+* Click on the triangle with a tool in it on the leftmost panel (11th icon down on the image below)
   * <img width="386" height="1276" alt="image" src="https://github.com/user-attachments/assets/a166bdde-b448-4252-8ca4-f5e0f46672e0" />
 
 * next on the panel to the right of the leftmost panel, 
