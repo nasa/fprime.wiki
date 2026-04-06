@@ -22,9 +22,9 @@
       1. debug (flight build with debug symbols on) to run FSW with debug, and 
       1. debug UT (builds unit tests along with building the other things.) to run unit tests with debug
 
-     <img width="457" height="194" alt="image" src="https://github.com/user-attachments/assets/b5351ae9-5eee-4a1b-b882-b90f15b01ffb" />
-     <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
-     <img width="405" height="670" alt="image" src="https://github.com/user-attachments/assets/0a19e260-9b07-4c8a-8bd8-12f8a2966d63" />
+         <img width="457" height="194" alt="image" src="https://github.com/user-attachments/assets/b5351ae9-5eee-4a1b-b882-b90f15b01ffb" />
+         <img width="606" height="139" alt="image" src="https://github.com/user-attachments/assets/3168f1e8-310f-4b2e-b50c-bd3ee0ca2bd7" />
+         <img width="405" height="670" alt="image" src="https://github.com/user-attachments/assets/0a19e260-9b07-4c8a-8bd8-12f8a2966d63" />
 
 * If you want to build unit test, then go to the "[Targets in Preset]" under "Build" and click edit (looks like a pencil) on it, it will allow you to select a target. Type your target, in our current assignment we are working on CRC for PrmDB, so we search for Svc_PrmDb in the entry box and select Svc_PrmDb_ut_exe (if you are trying to test Os, select Os_ut_exe)
      <img width="265" height="60" alt="image" src="https://github.com/user-attachments/assets/f4beb5ff-79af-4577-961b-66e7aae1ca9c" />
