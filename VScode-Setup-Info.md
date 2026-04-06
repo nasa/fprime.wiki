@@ -3,10 +3,11 @@
 <img width="709" height="143" alt="image" src="https://github.com/user-attachments/assets/a3c76b93-62dc-4fa1-974f-e7d41dfca841" />
 
 * Add the following to /Users/\<replace-with-your-user-name\>/Library/Application Support/Code/user/settings.json file
-
+```
     "cmake.debugConfig": {
         "MIMode": "lldb"
     },
+```
 * Click on the triangle with a tool in it on the leftmost panel (11th icon down)
      <img width="179" height="514" alt="image" src="https://github.com/user-attachments/assets/69d1800a-d269-41fe-91c9-5a3717492405" />
 
