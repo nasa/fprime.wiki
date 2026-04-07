@@ -1,3 +1,5 @@
+# CAVEAT: The following info is not complete!  This is useful info that I can remember to help. Please feel free to update as you see missing or incomplete information. Thanks!
+
 # How to set up vscode for building and running Unit Tests
 * NOTE: This process is the configuration for vscode cmake plugin. The F' cmake system is written so it is consistent with the way vscode builds through cmake. So this is normal vscode project setup except for the presets which is F' specific and the targets which are specific to any project.   This strategy will create a launch.json file that will work for all your unit tests. If you want to launch the debugger for the selected target (see instructions below to select your desired build target), you just have to click on the debug "bug" on the bar at the bottom of the vscode GUI.
     <img width="709" height="143" alt="image" src="https://github.com/user-attachments/assets/a3c76b93-62dc-4fa1-974f-e7d41dfca841" />
