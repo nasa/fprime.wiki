@@ -37,7 +37,7 @@
   * If it complains, it could be because it can't cmake, so make sure cmake is installed and that vscode can find the path to it. If it is in a non-standard location or for some reason vscode can't find it, you can add it to your /Users/\<put-your-user-name-here\>/Library/Application Support/Code/user/settings.json file and put the path to your cmake installation:
 
         Example: 
-        "cmake.cmakePath": "/Users/\<replace-with-your-user-name\>/\<path-to-your-cmake-installation\>/fprime/fprime-venv/bin/cmake"
+        "cmake.cmakePath": "/Users/<replace-with-your-user-name>/<path-to-your-cmake-installation>/fprime/fprime-venv/bin/cmake"
 
      <img width="399" height="77" alt="image" src="https://github.com/user-attachments/assets/eaaec719-8b73-48b8-b38e-641f100df956" />
 * Next either click 'Build" in one of the two places:
