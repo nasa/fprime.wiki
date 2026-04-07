@@ -55,6 +55,7 @@
 # How to setup VScode for debugging
 * See [@thomas-bc and @LeStarch VSCode settings info](https://github.com/nasa/fprime/discussions/2807)
   * Make sure the CMAKE Tools extension is installed. https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools
+  * You also need C/C++ extension pack: https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack for IntelliSense and debugging.
 * Make sure CMake is installed on your system
 * macOS: You do not need the full Xcode IDE (which is several gigabytes). You only need the Xcode Command Line Tools, which provide the clang compiler and lldb debugger. You can install these by running xcode-select --install in your terminal.
 * C/C++ Extension: The Microsoft C/C++ extension is required for IntelliSense and the actual debugging engine.
