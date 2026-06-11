@@ -77,7 +77,8 @@ Ref/Top
 
 ### Instance Members
 
-When referring to class instance members (variables and functions), use `this->`.
+When referring to class instance members (variables and functions), prefix
+the name with `this->`.
 
 *Example:*
 ```c++
