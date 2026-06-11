@@ -73,12 +73,25 @@ Svc/ComStub/
 Ref/Top
 ```
 
-## Class Self References (`this->`)
+## Referring to Class Members
 
-When referring to class members and functions, use of `this->` shall be explicit.
+### Instance Members
+
+When referring to class instance members (variables and function), use `this->`.
 
 *Example:*
 ```c++
 this->m_myMemberVariable = 1;
 this->myMemberFunction();
+```
+
+### Static Members
+
+When referring to static class members (variables, and functions), prefix
+the name with the enclosing class name:
+
+*Example:*
+```c++
+ClassName::m_myStaticVariable = 1;
+ClassName::myStaticFunction();
 ```
