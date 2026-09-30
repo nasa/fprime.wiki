@@ -6,7 +6,7 @@ This document will capture the style guide for developing F´ projects. These re
 
 ## Name Guidelines
 
-This section will recommend naming style for various items withing F´.
+This section will recommend naming style for various items within F´.
 
 **Constants, enumeration values, and compiler directives:** shall be defined in all-uppercase with tokens separated by '_' underscore.
 
@@ -49,7 +49,7 @@ Svc::ComStub // C++ form
 
 ## Module Directory Structure
 
-F´ constructs are each defined in a module and breakdown into several categories: Types, Ports, Components, and Typologies. Modules are grouped into various packages including framework (Fw), drivers (Drv), service components (Svc), etc. Modules within packages shall be organized into the following structure.
+F´ constructs are each defined in a module and breakdown into several categories: Types, Ports, Components, and Topologies. Modules are grouped into various packages including framework (Fw), drivers (Drv), service components (Svc), etc. Modules within packages shall be organized into the following structure.
 
 **Ports and Types:** these folders shall respectively fall into named package sub-folders "Ports" and "Types". 
 
@@ -57,7 +57,7 @@ F´ constructs are each defined in a module and breakdown into several categorie
 ```
 Fw/Ports/SuccessPort/
 ```
-> Notice that the SuccessPort module folder is placed in the "Ports" sub-directory if the Fw Package. Type module folders would be placed in "Types".
+> Notice that the SuccessPort module folder is placed in the "Ports" sub-directory of the Fw Package. Type module folders would be placed in "Types".
 
 *Components:* module directories are placed directly in the package directory.
 
